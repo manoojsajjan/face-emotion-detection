@@ -29,10 +29,10 @@ The system can identify three basic facial emotions: **Happy, Sad, and Neutral**
   ![Happy Face](/faceemotiondetection/documentation/faceemotion.png)
 
   ### 2. Sad Face
-  ![Sad Face](documentation/sadface.png)
+  ![Sad Face](/faceemotiondetection/documentation/sadface.png)
 
   ### 3. Neutral Face
-  ![Neutral Face](documentation/naturalface.png)
+  ![Neutral Face](/faceemotiondetection/documentation/naturalface.png)
 
 
 ## ⚙️ Installation and Setup
