@@ -26,7 +26,7 @@ The system can identify three basic facial emotions: **Happy, Sad, and Neutral**
 ## [ A ] Overview of kids learning application
   <!-- ![Overview](./images/overview.png) -->
   ### 1. Happy Face
-  ![Happy Face](documentation/faceemotion.png)
+  ![Happy Face](/faceemotiondetection/documentation/faceemotion.png)
 
   ### 2. Sad Face
   ![Sad Face](documentation/sadface.png)
